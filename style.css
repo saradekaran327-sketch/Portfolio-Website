@@ -1088,3 +1088,106 @@ color:#777;
 margin-top:20px;
 
 }
+
+/* =================================
+   MOBILE RESPONSIVE FIX
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Mobile Header */
+    header {
+        padding: 12px 6%;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .menu {
+        display: block;
+        color: #00e5ff;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #080b1c;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    header nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 16px;
+    }
+
+    /* Home Section */
+    .home {
+        min-height: auto;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 120px 7% 60px;
+        gap: 35px;
+    }
+
+    .home-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .home-content h3 {
+        font-size: 22px;
+    }
+
+    .home-content h1 {
+        font-size: clamp(36px, 10vw, 48px);
+    }
+
+    .home-content h2 {
+        font-size: clamp(21px, 6vw, 28px);
+        height: auto;
+        min-height: 40px;
+        line-height: 1.4;
+    }
+
+    .home-content p {
+        font-size: 16px;
+        margin: 18px 0;
+    }
+
+    /* Buttons */
+    .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .btn,
+    .btn2 {
+        padding: 12px 22px;
+    }
+
+    /* Social Icons */
+    .social {
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    /* Profile Image */
+    .home-image img {
+        width: min(70vw, 280px);
+        height: min(70vw, 280px);
+    }
+
+}
