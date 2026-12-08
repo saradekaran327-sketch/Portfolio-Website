@@ -1191,3 +1191,23 @@ margin-top:20px;
     }
 
 }
+
+/* Fix mobile heading and paragraph overlap */
+@media screen and (max-width: 768px) {
+
+    .home-content h2 {
+        display: block;
+        height: auto !important;
+        min-height: 0;
+        line-height: 1.4;
+        margin-bottom: 20px;
+        white-space: normal;
+    }
+
+    .home-content p {
+        display: block;
+        margin-top: 0;
+        line-height: 1.6;
+    }
+
+}
