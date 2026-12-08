@@ -128,9 +128,36 @@
     <!-- AOS Animation -->
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 
-    <!-- Custom JS -->
-    <script src="script.js"></script>
+    
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+<!-- Mobile Navigation -->
+<script>
+    const menu = document.querySelector('.menu');
+    const nav = document.querySelector('header nav');
+
+    menu.addEventListener('click', function () {
+        nav.classList.toggle('active');
+
+        const icon = menu.querySelector('i');
+
+        if (nav.classList.contains('active')) {
+            icon.classList.replace('bx-menu', 'bx-x');
+        } else {
+            icon.classList.replace('bx-x', 'bx-menu');
+        }
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            nav.classList.remove('active');
+
+            const icon = menu.querySelector('i');
+            icon.classList.replace('bx-x', 'bx-menu');
+        });
+    });
+</script>
 
 </body>
-
 </html>
